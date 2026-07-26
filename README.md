@@ -50,7 +50,7 @@ I am a B.Tech Information Technology student passionate about building scalable 
 
 <div align="center">
 
-<a href="https://linkedin.com/in/rudraksh026">
+<a href="https://www.linkedin.com/in/rudraksh-ab7a73293/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -58,7 +58,7 @@ I am a B.Tech Information Technology student passionate about building scalable 
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://rudraksh.42web.io/">
+<a href="https://rudraksh-ybu5.onrender.com/">
 <img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=google-chrome&logoColor=white"/>
 </a>
 
